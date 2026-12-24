@@ -13,6 +13,10 @@ AIGC:
 A pixel-art todo for people who procrastinate — built around the psychology of starting.
 v7: a **3D voxel room** with **4 lighting scenes**, **20 recolourable furniture pieces**, **11 themes**, **8-bit sounds**, reminders, a **farm-and-harvest focus page**, a **square glass coin jar** with a stable coin mound, **4 animated pixel landscapes**, **WebDAV multi-device sync** and a **centred strong-focus screen** — an Android app written in **Dart (Flutter) with a Rust core**.
 
+**Play in the browser** — https://quinnmono.github.io/pixodo/  
+**GitHub** — https://github.com/QuinnMono/pixodo  
+**Promo video (33 s)** — `pixodo-promo-16x9.mp4` (Bilibili) / `pixodo-promo-9x16.mp4` (Xiaohongshu)
+
 ![app](preview-app-today.png)
 
 ![preview](preview.png)
