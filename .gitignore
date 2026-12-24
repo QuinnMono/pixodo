@@ -1,0 +1,19 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android
+android/.gradle/
+android/local.properties
+android/app/build/
+android/app/src/main/jniLibs/
+
+# Rust
+rust/pixodo_core/target/
+
+# OS
+.DS_Store
+Thumbs.db
