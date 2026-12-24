@@ -250,21 +250,3 @@ The 33-second promo video is music only (*Bit Shift* — Kevin MacLeod, CC BY 4.
 ## License
 
 MIT — see [`LICENSE`](LICENSE). The bundled font keeps its own SIL OFL 1.1 licence.
-
----
-
-<details>
-<summary><b>AIGC declaration</b></summary>
-
-```yaml
-AIGC:
-  Label: "1"
-  ContentProducer: 001191340100MA8QP9WJ5400000
-  ProduceID: 847a374f-6e4f-4343-be1f-cf3a823983d8:f723c025-87d2-40c8-a179-17cd11313212
-  ReservedCode1: ""
-  ContentPropagator: 001191340100MA8QP9WJ5400000
-  PropagateID: 847a374f-6e4f-4343-be1f-cf3a823983d8:f723c025-87d2-40c8-a179-17cd11313212
-  ReservedCode2: ""
-```
-
-</details>
