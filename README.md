@@ -15,7 +15,8 @@ v7: a **3D voxel room** with **4 lighting scenes**, **20 recolourable furniture 
 
 **Play in the browser** — https://quinnmono.github.io/pixodo/  
 **GitHub** — https://github.com/QuinnMono/pixodo  
-**Promo video (33 s)** — `pixodo-promo-16x9.mp4` (Bilibili) / `pixodo-promo-9x16.mp4` (Xiaohongshu)
+**Promo video (33 s, music only)** — `pixodo-16x9.mp4` (Bilibili) / `pixodo-9x16.mp4` (Xiaohongshu)  
+**Promo covers** — `cover-bilibili-16x9.png` / `cover-xhs-3x4.png`
 
 ![app](preview-app-today.png)
 
