@@ -1,13 +1,3 @@
----
-AIGC:
-  Label: "1"
-  ContentProducer: 001191340100MA8QP9WJ5400000
-  ProduceID: 0ea2ac06-3932-4283-82aa-397f35282b98:583750af-0a75-4ba1-8f18-c5c0843eb673
-  ReservedCode1: ""
-  ContentPropagator: 001191340100MA8QP9WJ5400000
-  PropagateID: 0ea2ac06-3932-4283-82aa-397f35282b98:583750af-0a75-4ba1-8f18-c5c0843eb673
-  ReservedCode2: ""
----
 # PIXODO 背后的心理学
 
 > 先研究，再做。这份笔记回答三件事：人为什么会拖延、为什么会进行不下去、为什么讨厌学习；以及每条结论最后变成了 PIXODO 里的哪个功能。
